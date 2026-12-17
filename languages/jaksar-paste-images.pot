@@ -1,0 +1,457 @@
+# Copyright (C) 2026 Jakub Šarm
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-16T18:35:14+00:00\n"
+"Project-Id-Version: JakSar Paste Images 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jaksar-paste-images\n"
+"X-Domain: jaksar-paste-images\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: jaksar-paste-images.php:3
+#: includes/admin/class-admin.php:21
+#: includes/admin/class-admin.php:22
+#: includes/admin/class-admin.php:117
+msgid "JakSar Paste Images"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: jaksar-paste-images.php:4
+msgid "https://github.com/JakSar77/paste-images"
+msgstr ""
+
+#. Description of the plugin
+#: jaksar-paste-images.php:5
+msgid "Press Ctrl+V to upload a screenshot or a copied image straight into your post, page or Media Library. Rename, resize, crop and blur it before the upload."
+msgstr ""
+
+#. Author of the plugin
+#: jaksar-paste-images.php:7
+msgid "Jakub Šarm"
+msgstr ""
+
+#. Author URI of the plugin
+#: jaksar-paste-images.php:8
+msgid "https://jakubsarm.eu/"
+msgstr ""
+
+#: includes/admin/class-admin.php:34
+#: includes/admin/class-admin.php:167
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:74
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-admin.php:121
+msgid "Press Ctrl+V and the screenshot is in your post. Rename, resize, crop and blur it before the upload. No cloud, no API keys."
+msgstr ""
+
+#: includes/admin/class-admin.php:127
+msgid "Try Ctrl+V"
+msgstr ""
+
+#: includes/admin/class-admin.php:139
+msgid "Auto"
+msgstr ""
+
+#: includes/admin/class-admin.php:140
+msgid "As is"
+msgstr ""
+
+#: includes/admin/class-admin.php:146
+msgid "Pasted images"
+msgstr ""
+
+#: includes/admin/class-admin.php:147
+msgid "Saved before upload"
+msgstr ""
+
+#: includes/admin/class-admin.php:148
+msgid "Max width"
+msgstr ""
+
+#: includes/admin/class-admin.php:148
+msgid "Off"
+msgstr ""
+
+#: includes/admin/class-admin.php:149
+#: includes/admin/class-tab-settings.php:46
+msgid "Format"
+msgstr ""
+
+#: includes/admin/class-admin.php:168
+msgid "Try it"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:17
+msgid "Where Ctrl+V works"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:18
+msgid "Pasting text is never changed. The plugin acts only when the clipboard holds an image."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:21
+msgid "Block editor"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:21
+msgid "Pasted images go through your name, size and format settings."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:22
+msgid "Classic editor"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:22
+msgid "Upload and insert in the visual and text editor."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:23
+msgid "Media Library"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:23
+msgid "Upload in the library, on Add New and in the window where you choose an image."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:24
+msgid "Featured image"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:24
+msgid "Paste with the pointer over the featured image box, or with the focus in it."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:29
+msgid "Before the upload"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:30
+msgid "Everything happens in your browser, so only the finished image reaches the server."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:32
+msgid "Preview window"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:32
+msgid "Show the image with name, alt text, crop, arrows and blur. Enter inserts it."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:36
+msgid "Maximum width"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:37
+msgid "Wider images are scaled down. 0 keeps the width."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:49
+msgid "Automatic"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:50
+msgid "Keep the format"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:51
+msgid "Always WebP"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:52
+msgid "Always JPEG"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:54
+msgid "Automatic turns a PNG screenshot into WebP (or JPEG, where the browser or the server cannot handle WebP) only when that is clearly smaller. Images with transparency are never turned into JPEG."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:59
+msgid "Quality"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:68
+msgid "Name and alt text"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:69
+msgid "A screenshot arrives as “image.png”. Give it a name that says something."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:72
+#: includes/class-assets.php:136
+msgid "File name"
+msgstr ""
+
+#. translators: %s: the placeholders of the file name pattern
+#: includes/admin/class-tab-settings.php:78
+#, php-format
+msgid "Placeholders: %s. Accents are removed from the file name."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:84
+#: includes/class-assets.php:137
+msgid "Alt text"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:84
+msgid "Fill it with the title of the post. Describe the image yourself when it matters."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:87
+msgid "Inserted size"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:90
+msgid "Medium"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:91
+msgid "Large"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:92
+msgid "Full size"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:102
+msgid "Save changes"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:122
+msgid "In this browser you chose to insert images straight away."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:123
+msgid "Show the window again"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:137
+msgid "Smaller images for visitors"
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:139
+msgid "JakSar WebP & AVIF Converter is active. It also converts the JPEG and PNG images you paste."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:144
+msgid "JakSar WebP & AVIF Converter is a separate free plugin that makes WebP and AVIF copies of your whole library. It is not needed for pasting."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:146
+msgid "Look at the plugin"
+msgstr ""
+
+#: includes/admin/class-tab-try.php:11
+msgid "Try it here"
+msgstr ""
+
+#: includes/admin/class-tab-try.php:12
+msgid "Copy a screenshot or an image, then press Ctrl+V (⌘V on a Mac). Nothing is uploaded on this screen."
+msgstr ""
+
+#: includes/admin/class-tab-try.php:16
+msgid "Press Ctrl+V here"
+msgstr ""
+
+#: includes/admin/class-tab-try.php:23
+msgid "Copy an image"
+msgstr ""
+
+#. translators: %s: keyboard shortcut of the Windows snipping tool
+#: includes/admin/class-tab-try.php:27
+#, php-format
+msgid "Take a screenshot (on Windows %s) or copy an image from a web page or a graphics program."
+msgstr ""
+
+#: includes/admin/class-tab-try.php:32
+msgid "Paste it where you write"
+msgstr ""
+
+#. translators: %s: the keys Ctrl and V
+#: includes/admin/class-tab-try.php:36
+#, php-format
+msgid "In a post or page press %s. In the Media Library and in the image window it works the same way."
+msgstr ""
+
+#: includes/admin/class-tab-try.php:41
+msgid "Done"
+msgstr ""
+
+#: includes/admin/class-tab-try.php:42
+msgid "The image is in your Media Library with a readable file name, and in your text."
+msgstr ""
+
+#: includes/class-assets.php:133
+msgid "Paste image"
+msgstr ""
+
+#. translators: 1: number of the image shown, 2: number of pasted images
+#: includes/class-assets.php:135
+#, php-format
+msgid "Image %1$s of %2$s"
+msgstr ""
+
+#: includes/class-assets.php:138
+msgid "Describe the image for people who cannot see it."
+msgstr ""
+
+#: includes/class-assets.php:139
+msgid "Insert"
+msgstr ""
+
+#: includes/class-assets.php:140
+msgid "Upload"
+msgstr ""
+
+#: includes/class-assets.php:141
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-assets.php:142
+msgid "Crop"
+msgstr ""
+
+#: includes/class-assets.php:143
+msgid "Arrow"
+msgstr ""
+
+#: includes/class-assets.php:144
+msgid "Box"
+msgstr ""
+
+#: includes/class-assets.php:145
+msgid "Blur"
+msgstr ""
+
+#: includes/class-assets.php:146
+msgid "Undo"
+msgstr ""
+
+#: includes/class-assets.php:147
+msgid "Reset"
+msgstr ""
+
+#: includes/class-assets.php:148
+msgid "Edit the image"
+msgstr ""
+
+#: includes/class-assets.php:149
+msgid "Preview of the pasted image"
+msgstr ""
+
+#: includes/class-assets.php:150
+msgid "Insert straight away next time"
+msgstr ""
+
+#: includes/class-assets.php:151
+msgid "Enter confirms, Esc cancels"
+msgstr ""
+
+#: includes/class-assets.php:152
+msgid "Animated images are uploaded as they are."
+msgstr ""
+
+#: includes/class-assets.php:153
+msgid "Previous"
+msgstr ""
+
+#: includes/class-assets.php:154
+msgid "Next"
+msgstr ""
+
+#: includes/class-assets.php:157
+msgid "Preparing the image…"
+msgstr ""
+
+#: includes/class-assets.php:158
+msgid "Uploading the image…"
+msgstr ""
+
+#. translators: %s: number of images
+#: includes/class-assets.php:160
+#, php-format
+msgid "Uploading %s images…"
+msgstr ""
+
+#: includes/class-assets.php:161
+msgid "Image inserted."
+msgstr ""
+
+#: includes/class-assets.php:162
+msgid "Image uploaded to the Media Library."
+msgstr ""
+
+#: includes/class-assets.php:163
+msgid "Featured image set."
+msgstr ""
+
+#. translators: %s: reason given by the server
+#: includes/class-assets.php:165
+#, php-format
+msgid "Upload failed: %s"
+msgstr ""
+
+#. translators: %s: largest file the server accepts, for example "8 MB"
+#: includes/class-assets.php:167
+#, php-format
+msgid "The image is larger than this server accepts (%s)."
+msgstr ""
+
+#: includes/class-assets.php:168
+msgid "This type of image cannot be uploaded here."
+msgstr ""
+
+#: includes/class-assets.php:169
+msgid "The image in the clipboard could not be read."
+msgstr ""
+
+#: includes/class-assets.php:170
+msgid "Your session has expired. Reload the page and paste again."
+msgstr ""
+
+#: includes/class-assets.php:171
+msgid "You cannot upload files here."
+msgstr ""
+
+#: includes/class-assets.php:172
+msgid "The image is in the Media Library, but it cannot be inserted here."
+msgstr ""
+
+#: includes/class-assets.php:173
+msgid "Show the window next time"
+msgstr ""
+
+#: includes/class-assets.php:174
+msgid "View in the library"
+msgstr ""
+
+#: includes/class-assets.php:175
+msgid "Close"
+msgstr ""
+
+#. translators: %s: format, size in pixels and file size of the image in the clipboard
+#: includes/class-assets.php:179
+#, php-format
+msgid "In the clipboard: %s"
+msgstr ""
+
+#. translators: %s: format, size in pixels and file size of the image that would be uploaded
+#: includes/class-assets.php:181
+#, php-format
+msgid "Would be uploaded: %s"
+msgstr ""
+
+#: includes/class-assets.php:182
+msgid "There is no image in the clipboard."
+msgstr ""

@@ -1,0 +1,590 @@
+/* ==================================================================
+   JakSar Paste Images — settings screen
+   The look of the JakSar plugin family: brand gradient hero, stat tiles,
+   pill tabs, soft-shadow cards. Every rule is scoped to .jaksar-paste-wrap,
+   so another plugin of the family can be active at the same time.
+   ================================================================== */
+
+/* ---- Break out of WordPress content container ----------------- */
+
+#wpbody-content .jaksar-paste-wrap {
+	max-width: none;
+	width: auto;
+	margin: 0 24px 0 0;
+	padding: 0;
+}
+
+/* Tokens */
+.jaksar-paste-wrap {
+	--jsp-accent: #2271b1;
+	--jsp-accent-strong: #1e5d8f;
+	--jsp-accent-2: #4f8ff7;
+	--jsp-ok: #10b981;
+	--jsp-ok-dark: #047857;
+	--jsp-danger: #ef4444;
+	--jsp-muted: #64748b;
+	--jsp-text: #0f172a;
+	--jsp-text-2: #1e293b;
+	--jsp-border: #e2e8f0;
+	--jsp-border-soft: #eef2f7;
+	--jsp-card-bg: #ffffff;
+	--jsp-radius: 8px;
+	--jsp-radius-lg: 14px;
+	--jsp-shadow-sm: 0 1px 2px rgba(15, 23, 42, .05);
+	--jsp-shadow: 0 1px 3px rgba(15, 23, 42, .06), 0 1px 2px rgba(15, 23, 42, .04);
+	--jsp-shadow-lg: 0 10px 25px -10px rgba(15, 23, 42, .25);
+
+	color: var(--jsp-text);
+}
+
+/* ==================================================================
+   HERO — gradient header with logo, title and primary CTA
+   ================================================================== */
+
+.jaksar-paste-wrap .jsp-hero {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 22px;
+	padding: 28px 32px;
+	margin: 20px 0 22px;
+	border-radius: var(--jsp-radius-lg);
+	background: linear-gradient(135deg, #1F2C5C 0%, #2E7CF6 55%, #4F8FF7 100%);
+	color: #fff;
+	box-shadow: var(--jsp-shadow-lg);
+	overflow: hidden;
+}
+.jaksar-paste-wrap .jsp-hero::before,
+.jaksar-paste-wrap .jsp-hero::after {
+	content: "";
+	position: absolute;
+	border-radius: 50%;
+	pointer-events: none;
+}
+.jaksar-paste-wrap .jsp-hero::before {
+	top: -120px; right: -80px;
+	width: 360px; height: 360px;
+	background: radial-gradient(circle, #4F8FF7 0%, transparent 70%);
+	opacity: .35;
+}
+.jaksar-paste-wrap .jsp-hero::after {
+	bottom: -160px; left: 180px;
+	width: 320px; height: 320px;
+	background: radial-gradient(circle, #7B61FF 0%, transparent 70%);
+	opacity: .25;
+}
+.jaksar-paste-wrap .jsp-hero__logo {
+	position: relative; z-index: 1;
+	width: 80px; height: 80px;
+	flex-shrink: 0;
+	border-radius: 18px;
+	background: rgba(255, 255, 255, .14);
+	border: 1px solid rgba(255, 255, 255, .18);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 8px 20px rgba(15, 23, 42, .18);
+}
+.jaksar-paste-wrap .jsp-hero__logo img {
+	width: 58px; height: 58px;
+	display: block;
+}
+.jaksar-paste-wrap .jsp-hero__text {
+	position: relative; z-index: 1;
+	flex: 1; min-width: 0;
+}
+.jaksar-paste-wrap .jsp-hero__titlebar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 4px;
+}
+.jaksar-paste-wrap .jsp-hero__title {
+	font-size: 28px;
+	font-weight: 700;
+	margin: 0;
+	padding: 0;
+	color: #fff;
+	line-height: 1.15;
+	letter-spacing: -0.02em;
+}
+.jaksar-paste-wrap .jsp-hero__version {
+	padding: 3px 10px;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, .18);
+	color: rgba(255, 255, 255, .95);
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: .04em;
+	font-variant-numeric: tabular-nums;
+}
+.jaksar-paste-wrap .jsp-hero__tagline {
+	margin: 0;
+	font-size: 14px;
+	color: rgba(255, 255, 255, .85);
+	line-height: 1.55;
+	max-width: 640px;
+}
+.jaksar-paste-wrap .jsp-hero__cta {
+	position: relative; z-index: 1;
+	flex-shrink: 0;
+}
+
+.jaksar-paste-wrap .jsp-btn {
+	display: inline-flex;
+	box-sizing: border-box;
+	align-items: center;
+	gap: 8px;
+	padding: 13px 22px;
+	border-radius: 10px;
+	font-size: 14px;
+	font-weight: 600;
+	text-decoration: none;
+	line-height: 1;
+	transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+	white-space: nowrap;
+	cursor: pointer;
+	border: 0;
+}
+.jaksar-paste-wrap .jsp-btn .dashicons {
+	font-size: 18px;
+	width: 18px; height: 18px;
+	line-height: 1;
+	flex-shrink: 0;
+}
+.jaksar-paste-wrap .jsp-btn--hero {
+	background: #ffffff;
+	color: var(--jsp-accent);
+	box-shadow: 0 4px 14px rgba(15, 23, 42, .2);
+}
+.jaksar-paste-wrap .jsp-btn--hero:hover {
+	background: #f8fafc;
+	color: var(--jsp-accent-strong);
+	transform: translateY(-1px);
+	box-shadow: 0 8px 20px rgba(15, 23, 42, .25);
+}
+.jaksar-paste-wrap .jsp-btn--hero:focus {
+	outline: 2px solid rgba(255, 255, 255, .5);
+	outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+	.jaksar-paste-wrap .jsp-hero { flex-wrap: wrap; padding: 22px; gap: 16px; }
+	.jaksar-paste-wrap .jsp-hero__cta { width: 100%; }
+	.jaksar-paste-wrap .jsp-btn--hero { width: 100%; justify-content: center; }
+}
+
+/* ==================================================================
+   DASHBAR — large stat tiles
+   ================================================================== */
+
+.jaksar-paste-wrap .jsp-dashbar {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+	margin: 0 0 22px;
+}
+@media (max-width: 1100px) {
+	.jaksar-paste-wrap .jsp-dashbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+	.jaksar-paste-wrap .jsp-dashbar { grid-template-columns: 1fr; }
+}
+.jaksar-paste-wrap .jsp-dashbar__cell {
+	background: var(--jsp-card-bg);
+	border: 1px solid var(--jsp-border);
+	border-radius: var(--jsp-radius-lg);
+	padding: 18px 20px;
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	box-shadow: var(--jsp-shadow-sm);
+	transition: transform .15s ease, box-shadow .15s ease;
+}
+.jaksar-paste-wrap .jsp-dashbar__cell:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--jsp-shadow);
+}
+.jaksar-paste-wrap .jsp-dashbar__icon {
+	width: 44px; height: 44px;
+	flex-shrink: 0;
+	border-radius: 12px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+}
+.jaksar-paste-wrap .jsp-dashbar__icon.dashicons::before {
+	font-size: 22px;
+	width: 22px; height: 22px;
+	line-height: 1;
+}
+.jaksar-paste-wrap .jsp-dashbar__body {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+.jaksar-paste-wrap .jsp-dashbar__label {
+	font-size: 10px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: .08em;
+	color: var(--jsp-muted);
+}
+.jaksar-paste-wrap .jsp-dashbar__value {
+	font-size: 24px;
+	font-weight: 700;
+	color: var(--jsp-text);
+	font-variant-numeric: tabular-nums;
+	line-height: 1.15;
+	letter-spacing: -0.02em;
+}
+.jaksar-paste-wrap .is-savings .jsp-dashbar__icon  { background: linear-gradient(135deg, #10b981, #059669); }
+.jaksar-paste-wrap .is-savings .jsp-dashbar__value { color: var(--jsp-ok-dark); }
+.jaksar-paste-wrap .is-pasted .jsp-dashbar__icon   { background: linear-gradient(135deg, #60a5fa, #2271b1); }
+.jaksar-paste-wrap .is-pasted .jsp-dashbar__value  { color: var(--jsp-accent); }
+.jaksar-paste-wrap .is-width .jsp-dashbar__icon    { background: linear-gradient(135deg, #818cf8, #4f46e5); }
+.jaksar-paste-wrap .is-format .jsp-dashbar__icon   { background: linear-gradient(135deg, #fbbf24, #d97706); }
+
+/* ==================================================================
+   TABS — modern pill segmented control
+   ================================================================== */
+
+/* WordPress core styles ".wrap h2.nav-tab-wrapper" with margin: 0 and padding-bottom: 0 (specificity 0,2,1),
+   so the selector here has to be more specific than that. */
+.jaksar-paste-wrap h2.jsp-tabs.nav-tab-wrapper {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: stretch;
+	gap: 6px;
+	padding: 8px;
+	margin: 0 0 24px;
+	background: #ffffff;
+	border: 1px solid var(--jsp-border);
+	border-radius: 14px;
+	box-shadow: var(--jsp-shadow-sm);
+}
+.jaksar-paste-wrap .jsp-tabs .nav-tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 22px;
+	margin: 0;
+	background: transparent;
+	border: 0;
+	border-radius: 10px;
+	color: var(--jsp-muted);
+	font-weight: 600;
+	font-size: 14px;
+	line-height: 1;
+	text-decoration: none;
+	transition: background .2s ease, color .2s ease, box-shadow .2s ease, transform .15s ease;
+	float: none;
+	height: auto;
+	letter-spacing: -0.005em;
+}
+.jaksar-paste-wrap .jsp-tabs .nav-tab .dashicons {
+	font-size: 18px;
+	width: 18px; height: 18px;
+	line-height: 1;
+	flex-shrink: 0;
+	opacity: .7;
+}
+.jaksar-paste-wrap .jsp-tabs .nav-tab:hover {
+	background: #f1f5f9;
+	color: var(--jsp-text);
+	box-shadow: none;
+}
+.jaksar-paste-wrap .jsp-tabs .nav-tab.nav-tab-active,
+.jaksar-paste-wrap .jsp-tabs .nav-tab.nav-tab-active:hover {
+	background: linear-gradient(135deg, var(--jsp-accent) 0%, var(--jsp-accent-2) 100%);
+	color: #ffffff;
+	box-shadow: 0 4px 12px rgba(34, 113, 177, .3);
+	transform: translateY(-1px);
+}
+.jaksar-paste-wrap .jsp-tabs .nav-tab:hover .dashicons,
+.jaksar-paste-wrap .jsp-tabs .nav-tab.nav-tab-active .dashicons { opacity: 1; }
+
+@media (max-width: 720px) {
+	.jaksar-paste-wrap h2.jsp-tabs.nav-tab-wrapper { display: flex; }
+	.jaksar-paste-wrap .jsp-tabs .nav-tab { flex: 1; justify-content: center; padding: 11px 12px; }
+}
+
+/* ==================================================================
+   CARD system
+   ================================================================== */
+
+.jaksar-paste-wrap .jsp-card {
+	background: var(--jsp-card-bg);
+	border: 1px solid var(--jsp-border);
+	border-radius: var(--jsp-radius-lg);
+	padding: 24px 26px;
+	margin: 0 0 16px;
+	box-shadow: var(--jsp-shadow-sm);
+}
+.jaksar-paste-wrap .jsp-card__title {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0 0 6px;
+	font-size: 16px;
+	font-weight: 700;
+	color: var(--jsp-text);
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+}
+.jaksar-paste-wrap .jsp-card__title .dashicons {
+	font-size: 22px;
+	width: 22px; height: 22px;
+	line-height: 1;
+	color: var(--jsp-accent);
+	flex-shrink: 0;
+}
+.jaksar-paste-wrap .jsp-card__desc {
+	margin: 0 0 16px;
+	color: var(--jsp-muted);
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+/* Adaptive grid: 1 → 2 columns. The gap spaces the cards, their own margin would double it. */
+.jaksar-paste-wrap .jsp-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+	margin-bottom: 16px;
+}
+.jaksar-paste-wrap .jsp-grid > .jsp-card { margin: 0; }
+@media (max-width: 1100px) {
+	.jaksar-paste-wrap .jsp-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ==================================================================
+   FIELD rows inside cards
+   ================================================================== */
+
+.jaksar-paste-wrap .jsp-field {
+	display: grid;
+	grid-template-columns: 160px minmax(0, 1fr);
+	gap: 12px 20px;
+	align-items: start;
+	padding: 14px 0;
+	border-top: 1px solid var(--jsp-border-soft);
+}
+.jaksar-paste-wrap .jsp-field:first-of-type { border-top: 0; padding-top: 6px; }
+.jaksar-paste-wrap .jsp-field__label {
+	font-weight: 600;
+	color: var(--jsp-text-2);
+	font-size: 13px;
+	line-height: 1.6;
+}
+.jaksar-paste-wrap .jsp-field__help {
+	color: var(--jsp-muted);
+	font-size: 12px;
+	margin: 6px 0 0;
+	line-height: 1.5;
+}
+.jaksar-paste-wrap .jsp-field__control label { display: inline-flex; align-items: center; gap: 6px; margin-right: 14px; line-height: 1.8; }
+.jaksar-paste-wrap .jsp-field__control input[type="number"] { width: 90px; }
+.jaksar-paste-wrap .jsp-field__control input[type="text"] { width: 100%; max-width: 25em; }
+.jaksar-paste-wrap .jsp-field__control select { max-width: 100%; }
+.jaksar-paste-wrap .jsp-unit { color: var(--jsp-muted); font-size: 12px; }
+
+@media (max-width: 720px) {
+	.jaksar-paste-wrap .jsp-field { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ==================================================================
+   TOOLTIPS (info "i" circles)
+   ================================================================== */
+
+.jaksar-paste-wrap .jsp-hint {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 15px; height: 15px;
+	border-radius: 50%;
+	background: #e2e8f0;
+	color: #475569;
+	font-size: 10px;
+	font-weight: 700;
+	font-style: normal;
+	cursor: help;
+	margin-left: 4px;
+	vertical-align: 1px;
+	position: relative;
+}
+.jaksar-paste-wrap .jsp-hint:hover { background: #cbd5e1; }
+.jaksar-paste-wrap .jsp-hint::after {
+	content: attr(data-tip);
+	position: absolute;
+	bottom: calc(100% + 8px); left: 50%;
+	transform: translateX(-50%);
+	background: #0f172a;
+	color: #f1f5f9;
+	font-size: 12px;
+	font-weight: 400;
+	padding: 8px 10px;
+	border-radius: 6px;
+	white-space: normal;
+	width: max-content;
+	max-width: 260px;
+	line-height: 1.45;
+	pointer-events: none;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity .1s ease .3s, visibility 0s linear .4s;
+	z-index: 100;
+	box-shadow: 0 10px 25px -5px rgba(15, 23, 42, .3);
+	text-align: left;
+}
+.jaksar-paste-wrap .jsp-hint:hover::after,
+.jaksar-paste-wrap .jsp-hint:focus::after {
+	opacity: 1;
+	visibility: visible;
+	transition: opacity .1s ease .3s;
+}
+
+/* ==================================================================
+   CHIPS
+   ================================================================== */
+
+.jaksar-paste-wrap .jsp-caps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.jaksar-paste-wrap .jsp-caps li {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	margin: 0;
+	padding: 6px 13px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	background: #f1f5f9;
+	color: #334155;
+	border: 1px solid transparent;
+}
+.jaksar-paste-wrap .jsp-caps li.is-ok { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+.jaksar-paste-wrap .jsp-caps li .jsp-dot {
+	width: 8px; height: 8px;
+	border-radius: 50%;
+	background: var(--jsp-muted);
+	flex-shrink: 0;
+}
+.jaksar-paste-wrap .jsp-caps li.is-ok .jsp-dot { background: var(--jsp-ok); box-shadow: 0 0 0 3px rgba(16, 185, 129, .18); }
+
+/* ==================================================================
+   NUMBERED STEPS — how it works
+   ================================================================== */
+
+.jaksar-paste-wrap .jsp-steps {
+	counter-reset: jsp-step;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	margin-bottom: 16px;
+}
+.jaksar-paste-wrap .jsp-step {
+	position: relative;
+	background: var(--jsp-card-bg);
+	border: 1px solid var(--jsp-border);
+	border-radius: var(--jsp-radius-lg);
+	padding: 22px 26px 22px 78px;
+	box-shadow: var(--jsp-shadow-sm);
+}
+.jaksar-paste-wrap .jsp-step::before {
+	counter-increment: jsp-step;
+	content: counter(jsp-step);
+	position: absolute;
+	top: 22px; left: 22px;
+	width: 36px; height: 36px;
+	border-radius: 12px;
+	background: linear-gradient(135deg, var(--jsp-accent) 0%, var(--jsp-accent-2) 100%);
+	color: #fff;
+	font-weight: 700;
+	font-size: 15px;
+	display: flex; align-items: center; justify-content: center;
+	box-shadow: 0 4px 10px rgba(34, 113, 177, .3);
+}
+.jaksar-paste-wrap .jsp-step h3 {
+	margin: 2px 0 6px;
+	font-size: 16px;
+	font-weight: 700;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--jsp-text);
+	letter-spacing: -0.01em;
+}
+.jaksar-paste-wrap .jsp-step h3 .dashicons {
+	font-size: 20px;
+	width: 20px; height: 20px;
+	color: var(--jsp-accent);
+	line-height: 1;
+}
+.jaksar-paste-wrap .jsp-step p { margin: 4px 0 0; color: var(--jsp-muted); font-size: 13px; line-height: 1.55; }
+
+.jaksar-paste-wrap kbd {
+	display: inline-block;
+	padding: 1px 7px;
+	border: 1px solid var(--jsp-border);
+	border-bottom-width: 2px;
+	border-radius: 6px;
+	background: #f8fafc;
+	color: var(--jsp-text);
+	font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+	font-size: 12px;
+}
+
+/* ==================================================================
+   TRY IT — paste zone that uploads nothing
+   ================================================================== */
+
+.jaksar-paste-wrap .jsp-zone {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	min-height: 220px;
+	padding: 24px;
+	border: 2px dashed #94a3b8;
+	border-radius: var(--jsp-radius-lg);
+	background: #f8fafc;
+	text-align: center;
+	color: var(--jsp-muted);
+	cursor: pointer;
+	transition: border-color .15s ease, background .15s ease;
+}
+.jaksar-paste-wrap .jsp-zone:hover,
+.jaksar-paste-wrap .jsp-zone:focus {
+	border-color: var(--jsp-accent);
+	background: #eff6ff;
+	outline: none;
+}
+.jaksar-paste-wrap .jsp-zone:focus-visible { box-shadow: 0 0 0 3px rgba(34, 113, 177, .25); }
+.jaksar-paste-wrap .jsp-zone .dashicons {
+	font-size: 40px;
+	width: 40px; height: 40px;
+	color: var(--jsp-accent);
+}
+.jaksar-paste-wrap .jsp-zone img {
+	max-width: 100%;
+	max-height: 360px;
+	border-radius: var(--jsp-radius);
+	box-shadow: var(--jsp-shadow-lg);
+}
+
+/* ==================================================================
+   Submit row
+   ================================================================== */
+
+.jaksar-paste-wrap p.submit { margin-top: 0; padding-top: 0; }

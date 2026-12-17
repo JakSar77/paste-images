@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1544" height="500" viewBox="0 0 1544 500"
+     preserveAspectRatio="xMidYMid meet" shape-rendering="geometricPrecision">
+  <!--
+    Plugin banner for JakSar Paste Images.
+    1544×500 master — exports cleanly to 772×250 (normal) and 1544×500 (retina) PNG.
+    Keep every label at 22 px or more: at 772 px wide the banner is shown at half size,
+    and anything smaller is unreadable.
+  -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F2C5C"/>
+      <stop offset="55%" stop-color="#2448A8"/>
+      <stop offset="100%" stop-color="#2E7CF6"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE27A"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed gradient background -->
+  <rect x="0" y="0" width="1544" height="500" fill="url(#bg)"/>
+
+  <!-- Ambient glow top-right -->
+  <circle cx="1380" cy="120" r="240" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="1420" cy="200" r="140" fill="#FFFFFF" opacity="0.06"/>
+
+  <!-- LEFT: product name + tagline -->
+  <g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <text x="80" y="138" font-size="88" font-weight="800" letter-spacing="-2">JakSar</text>
+    <text x="80" y="210" font-size="64" font-weight="800" letter-spacing="-1">Paste Images</text>
+    <text x="80" y="272" font-size="32" font-weight="400" opacity="0.88">
+      Press Ctrl+V and the screenshot is in your post
+    </text>
+    <text x="80" y="316" font-size="32" font-weight="400" opacity="0.72">
+      Rename, resize, crop and blur before upload. No cloud.
+    </text>
+
+    <!-- Feature badges row -->
+    <g transform="translate(80 368)">
+      <g transform="translate(0 0)">
+        <rect x="0" y="0" width="180" height="48" rx="24" fill="#FFFFFF" opacity="0.14"/>
+        <text x="90" y="32" text-anchor="middle" font-size="22" font-weight="600">Free &amp; GPLv2</text>
+      </g>
+      <g transform="translate(200 0)">
+        <rect x="0" y="0" width="240" height="48" rx="24" fill="#FFFFFF" opacity="0.14"/>
+        <text x="120" y="32" text-anchor="middle" font-size="22" font-weight="600">Classic + blocks</text>
+      </g>
+      <g transform="translate(460 0)">
+        <rect x="0" y="0" width="200" height="48" rx="24" fill="#FFFFFF" opacity="0.14"/>
+        <text x="100" y="32" text-anchor="middle" font-size="22" font-weight="600">Media Library</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- RIGHT: clipboard → post illustration -->
+  <g transform="translate(985 95)" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+    <!-- Clipboard with a screenshot -->
+    <g transform="translate(0 50)">
+      <rect x="0" y="0" width="180" height="230" rx="16" fill="#FFFFFF" opacity="0.95"/>
+      <rect x="55" y="-16" width="70" height="36" rx="10" fill="#FFFFFF"/>
+      <circle cx="90" cy="-2" r="6" fill="#2A5BB0"/>
+      <rect x="14" y="30" width="152" height="136" rx="8" fill="#D8E6FF"/>
+      <path d="M22 162 L58 119 L88 142 L114 124 L158 162 Z" fill="#2E7CF6" opacity="0.85"/>
+      <circle cx="46" cy="58" r="10" fill="url(#sun)"/>
+      <text x="90" y="205" text-anchor="middle" font-size="22" font-weight="700" fill="#1F2C5C">image.png</text>
+    </g>
+
+    <!-- Keycaps Ctrl + V -->
+    <g transform="translate(196 118)">
+      <rect x="0" y="0" width="70" height="46" rx="10" fill="#FFFFFF" opacity="0.18"/>
+      <text x="35" y="31" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">Ctrl</text>
+      <rect x="14" y="56" width="42" height="46" rx="10" fill="#FFFFFF" opacity="0.18"/>
+      <text x="35" y="87" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">V</text>
+      <g stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(12 118)">
+        <line x1="0" y1="14" x2="44" y2="14"/>
+        <polyline points="30,0 44,14 30,28"/>
+      </g>
+    </g>
+
+    <!-- Post with the image in place -->
+    <g transform="translate(286 0)">
+      <rect x="0" y="0" width="220" height="310" rx="16" fill="#FFFFFF"/>
+      <rect x="18" y="22" width="140" height="14" rx="7" fill="#1F2C5C"/>
+      <rect x="18" y="52" width="184" height="9" rx="4" fill="#C9D4EA"/>
+      <rect x="18" y="70" width="160" height="9" rx="4" fill="#C9D4EA"/>
+      <rect x="18" y="96" width="184" height="134" rx="8" fill="#C8F3E0"/>
+      <path d="M28 226 L72 174 L106 204 L134 184 L192 226 Z" fill="#1DBA7C"/>
+      <circle cx="56" cy="126" r="11" fill="url(#sun)"/>
+      <rect x="18" y="248" width="184" height="9" rx="4" fill="#C9D4EA"/>
+      <rect x="18" y="266" width="120" height="9" rx="4" fill="#C9D4EA"/>
+    </g>
+  </g>
+</svg>

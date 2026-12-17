@@ -1,0 +1,459 @@
+# Czech translation of JakSar Paste Images.
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: JakSar Paste Images 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jaksar-paste-images\n"
+"Last-Translator: \n"
+"Language-Team: Czech\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-16T18:35:14+00:00\n"
+"PO-Revision-Date: 2026-12-16 19:40+0100\n"
+"Language: cs_CZ\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"X-Domain: jaksar-paste-images\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+#. Plugin Name of the plugin
+#: jaksar-paste-images.php:3
+#: includes/admin/class-admin.php:21
+#: includes/admin/class-admin.php:22
+#: includes/admin/class-admin.php:117
+msgid "JakSar Paste Images"
+msgstr "JakSar Paste Images"
+
+#. Plugin URI of the plugin
+#: jaksar-paste-images.php:4
+msgid "https://github.com/JakSar77/paste-images"
+msgstr "https://github.com/JakSar77/paste-images"
+
+#. Description of the plugin
+#: jaksar-paste-images.php:5
+msgid "Press Ctrl+V to upload a screenshot or a copied image straight into your post, page or Media Library. Rename, resize, crop and blur it before the upload."
+msgstr "Stisknutím Ctrl+V nahrajete snímek obrazovky nebo zkopírovaný obrázek rovnou do příspěvku, stránky nebo knihovny médií. Před nahráním ho můžete přejmenovat, zmenšit, oříznout a rozmazat."
+
+#. Author of the plugin
+#: jaksar-paste-images.php:7
+msgid "Jakub Šarm"
+msgstr "Jakub Šarm"
+
+#. Author URI of the plugin
+#: jaksar-paste-images.php:8
+msgid "https://jakubsarm.eu/"
+msgstr "https://jakubsarm.eu/"
+
+#: includes/admin/class-admin.php:34
+#: includes/admin/class-admin.php:167
+msgid "Settings"
+msgstr "Nastavení"
+
+#: includes/admin/class-admin.php:74
+msgid "Settings saved."
+msgstr "Nastavení bylo uloženo."
+
+#: includes/admin/class-admin.php:121
+msgid "Press Ctrl+V and the screenshot is in your post. Rename, resize, crop and blur it before the upload. No cloud, no API keys."
+msgstr "Stiskněte Ctrl+V a snímek obrazovky je v příspěvku. Před nahráním ho přejmenujte, zmenšete, ořízněte nebo rozmažte. Bez cloudu a bez API klíčů."
+
+#: includes/admin/class-admin.php:127
+msgid "Try Ctrl+V"
+msgstr "Vyzkoušet Ctrl+V"
+
+#: includes/admin/class-admin.php:139
+msgid "Auto"
+msgstr "Auto"
+
+#: includes/admin/class-admin.php:140
+msgid "As is"
+msgstr "Beze změny"
+
+#: includes/admin/class-admin.php:146
+msgid "Pasted images"
+msgstr "Vložené obrázky"
+
+#: includes/admin/class-admin.php:147
+msgid "Saved before upload"
+msgstr "Ušetřeno před nahráním"
+
+#: includes/admin/class-admin.php:148
+msgid "Max width"
+msgstr "Max. šířka"
+
+#: includes/admin/class-admin.php:148
+msgid "Off"
+msgstr "Vypnuto"
+
+#: includes/admin/class-admin.php:149
+#: includes/admin/class-tab-settings.php:46
+msgid "Format"
+msgstr "Formát"
+
+#: includes/admin/class-admin.php:168
+msgid "Try it"
+msgstr "Vyzkoušet"
+
+#: includes/admin/class-tab-settings.php:17
+msgid "Where Ctrl+V works"
+msgstr "Kde funguje Ctrl+V"
+
+#: includes/admin/class-tab-settings.php:18
+msgid "Pasting text is never changed. The plugin acts only when the clipboard holds an image."
+msgstr "Vkládání textu se nijak nemění. Plugin zasáhne jen tehdy, když je ve schránce obrázek."
+
+#: includes/admin/class-tab-settings.php:21
+msgid "Block editor"
+msgstr "Blokový editor"
+
+#: includes/admin/class-tab-settings.php:21
+msgid "Pasted images go through your name, size and format settings."
+msgstr "Na vložené obrázky se použije nastavení názvu, velikosti a formátu."
+
+#: includes/admin/class-tab-settings.php:22
+msgid "Classic editor"
+msgstr "Klasický editor"
+
+#: includes/admin/class-tab-settings.php:22
+msgid "Upload and insert in the visual and text editor."
+msgstr "Nahrání a vložení ve vizuálním i textovém editoru."
+
+#: includes/admin/class-tab-settings.php:23
+msgid "Media Library"
+msgstr "Knihovna médií"
+
+#: includes/admin/class-tab-settings.php:23
+msgid "Upload in the library, on Add New and in the window where you choose an image."
+msgstr "Nahrání v knihovně, na stránce pro přidání souboru a v okně pro výběr obrázku."
+
+#: includes/admin/class-tab-settings.php:24
+msgid "Featured image"
+msgstr "Náhledový obrázek"
+
+#: includes/admin/class-tab-settings.php:24
+msgid "Paste with the pointer over the featured image box, or with the focus in it."
+msgstr "Vkládejte s ukazatelem myši nad panelem náhledového obrázku, nebo když je v něm kurzor."
+
+#: includes/admin/class-tab-settings.php:29
+msgid "Before the upload"
+msgstr "Před nahráním"
+
+#: includes/admin/class-tab-settings.php:30
+msgid "Everything happens in your browser, so only the finished image reaches the server."
+msgstr "Vše probíhá ve vašem prohlížeči, na server se dostane jen hotový obrázek."
+
+#: includes/admin/class-tab-settings.php:32
+msgid "Preview window"
+msgstr "Okno s náhledem"
+
+#: includes/admin/class-tab-settings.php:32
+msgid "Show the image with name, alt text, crop, arrows and blur. Enter inserts it."
+msgstr "Zobrazit obrázek s názvem, alternativním textem, ořezem, šipkami a rozmazáním. Klávesa Enter ho vloží."
+
+#: includes/admin/class-tab-settings.php:36
+msgid "Maximum width"
+msgstr "Maximální šířka"
+
+#: includes/admin/class-tab-settings.php:37
+msgid "Wider images are scaled down. 0 keeps the width."
+msgstr "Širší obrázky se zmenší. Hodnota 0 šířku zachová."
+
+#: includes/admin/class-tab-settings.php:49
+msgid "Automatic"
+msgstr "Automaticky"
+
+#: includes/admin/class-tab-settings.php:50
+msgid "Keep the format"
+msgstr "Zachovat formát"
+
+#: includes/admin/class-tab-settings.php:51
+msgid "Always WebP"
+msgstr "Vždy WebP"
+
+#: includes/admin/class-tab-settings.php:52
+msgid "Always JPEG"
+msgstr "Vždy JPEG"
+
+#: includes/admin/class-tab-settings.php:54
+msgid "Automatic turns a PNG screenshot into WebP (or JPEG, where the browser or the server cannot handle WebP) only when that is clearly smaller. Images with transparency are never turned into JPEG."
+msgstr "Volba Automaticky převede snímek obrazovky ve formátu PNG na WebP (nebo na JPEG, pokud prohlížeč či server WebP neumí), jen když je výsledek výrazně menší. Obrázky s průhledností se na JPEG nikdy nepřevádějí."
+
+#: includes/admin/class-tab-settings.php:59
+msgid "Quality"
+msgstr "Kvalita"
+
+#: includes/admin/class-tab-settings.php:68
+msgid "Name and alt text"
+msgstr "Název a alternativní text"
+
+#: includes/admin/class-tab-settings.php:69
+msgid "A screenshot arrives as “image.png”. Give it a name that says something."
+msgstr "Snímek obrazovky přichází jako „image.png“. Dejte mu název, který něco říká."
+
+#: includes/admin/class-tab-settings.php:72
+#: includes/class-assets.php:136
+msgid "File name"
+msgstr "Název souboru"
+
+#. translators: %s: the placeholders of the file name pattern
+#: includes/admin/class-tab-settings.php:78
+#, php-format
+msgid "Placeholders: %s. Accents are removed from the file name."
+msgstr "Zástupné značky: %s. Z názvu souboru se odstraní diakritika."
+
+#: includes/admin/class-tab-settings.php:84
+#: includes/class-assets.php:137
+msgid "Alt text"
+msgstr "Alternativní text"
+
+#: includes/admin/class-tab-settings.php:84
+msgid "Fill it with the title of the post. Describe the image yourself when it matters."
+msgstr "Vyplnit názvem příspěvku. Pokud na popisu záleží, popište obrázek sami."
+
+#: includes/admin/class-tab-settings.php:87
+msgid "Inserted size"
+msgstr "Vkládaná velikost"
+
+#: includes/admin/class-tab-settings.php:90
+msgid "Medium"
+msgstr "Střední"
+
+#: includes/admin/class-tab-settings.php:91
+msgid "Large"
+msgstr "Velká"
+
+#: includes/admin/class-tab-settings.php:92
+msgid "Full size"
+msgstr "Plná velikost"
+
+#: includes/admin/class-tab-settings.php:102
+msgid "Save changes"
+msgstr "Uložit změny"
+
+#: includes/admin/class-tab-settings.php:122
+msgid "In this browser you chose to insert images straight away."
+msgstr "V tomto prohlížeči je zapnuté vkládání obrázků bez okna s náhledem."
+
+#: includes/admin/class-tab-settings.php:123
+msgid "Show the window again"
+msgstr "Znovu zobrazovat okno"
+
+#: includes/admin/class-tab-settings.php:137
+msgid "Smaller images for visitors"
+msgstr "Menší obrázky pro návštěvníky"
+
+#: includes/admin/class-tab-settings.php:139
+msgid "JakSar WebP & AVIF Converter is active. It also converts the JPEG and PNG images you paste."
+msgstr "Plugin JakSar WebP & AVIF Converter je aktivní. Převádí i vložené obrázky ve formátu JPEG a PNG."
+
+#: includes/admin/class-tab-settings.php:144
+msgid "JakSar WebP & AVIF Converter is a separate free plugin that makes WebP and AVIF copies of your whole library. It is not needed for pasting."
+msgstr "JakSar WebP & AVIF Converter je samostatný bezplatný plugin, který vytvoří WebP a AVIF kopie celé knihovny médií. Pro vkládání obrázků potřeba není."
+
+#: includes/admin/class-tab-settings.php:146
+msgid "Look at the plugin"
+msgstr "Zobrazit plugin"
+
+#: includes/admin/class-tab-try.php:11
+msgid "Try it here"
+msgstr "Vyzkoušejte si to"
+
+#: includes/admin/class-tab-try.php:12
+msgid "Copy a screenshot or an image, then press Ctrl+V (⌘V on a Mac). Nothing is uploaded on this screen."
+msgstr "Zkopírujte snímek obrazovky nebo obrázek a stiskněte Ctrl+V (na Macu ⌘V). Na této stránce se nic nenahrává."
+
+#: includes/admin/class-tab-try.php:16
+msgid "Press Ctrl+V here"
+msgstr "Zde stiskněte Ctrl+V"
+
+#: includes/admin/class-tab-try.php:23
+msgid "Copy an image"
+msgstr "Zkopírujte obrázek"
+
+#. translators: %s: keyboard shortcut of the Windows snipping tool
+#: includes/admin/class-tab-try.php:27
+#, php-format
+msgid "Take a screenshot (on Windows %s) or copy an image from a web page or a graphics program."
+msgstr "Pořiďte snímek obrazovky (ve Windows %s) nebo zkopírujte obrázek z webové stránky či grafického programu."
+
+#: includes/admin/class-tab-try.php:32
+msgid "Paste it where you write"
+msgstr "Vložte ho tam, kde píšete"
+
+#. translators: %s: the keys Ctrl and V
+#: includes/admin/class-tab-try.php:36
+#, php-format
+msgid "In a post or page press %s. In the Media Library and in the image window it works the same way."
+msgstr "V příspěvku nebo na stránce stiskněte %s. V knihovně médií a v okně pro výběr obrázku to funguje stejně."
+
+#: includes/admin/class-tab-try.php:41
+msgid "Done"
+msgstr "Hotovo"
+
+#: includes/admin/class-tab-try.php:42
+msgid "The image is in your Media Library with a readable file name, and in your text."
+msgstr "Obrázek je v knihovně médií pod srozumitelným názvem souboru a také ve vašem textu."
+
+#: includes/class-assets.php:133
+msgid "Paste image"
+msgstr "Vložení obrázku"
+
+#. translators: 1: number of the image shown, 2: number of pasted images
+#: includes/class-assets.php:135
+#, php-format
+msgid "Image %1$s of %2$s"
+msgstr "Obrázek %1$s z %2$s"
+
+#: includes/class-assets.php:138
+msgid "Describe the image for people who cannot see it."
+msgstr "Popište obrázek lidem, kteří ho nevidí."
+
+#: includes/class-assets.php:139
+msgid "Insert"
+msgstr "Vložit"
+
+#: includes/class-assets.php:140
+msgid "Upload"
+msgstr "Nahrát"
+
+#: includes/class-assets.php:141
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: includes/class-assets.php:142
+msgid "Crop"
+msgstr "Oříznout"
+
+#: includes/class-assets.php:143
+msgid "Arrow"
+msgstr "Šipka"
+
+#: includes/class-assets.php:144
+msgid "Box"
+msgstr "Rámeček"
+
+#: includes/class-assets.php:145
+msgid "Blur"
+msgstr "Rozmazat"
+
+#: includes/class-assets.php:146
+msgid "Undo"
+msgstr "Zpět"
+
+#: includes/class-assets.php:147
+msgid "Reset"
+msgstr "Obnovit"
+
+#: includes/class-assets.php:148
+msgid "Edit the image"
+msgstr "Upravit obrázek"
+
+#: includes/class-assets.php:149
+msgid "Preview of the pasted image"
+msgstr "Náhled vkládaného obrázku"
+
+#: includes/class-assets.php:150
+msgid "Insert straight away next time"
+msgstr "Příště vložit rovnou"
+
+#: includes/class-assets.php:151
+msgid "Enter confirms, Esc cancels"
+msgstr "Enter potvrdí, Esc zruší"
+
+#: includes/class-assets.php:152
+msgid "Animated images are uploaded as they are."
+msgstr "Animované obrázky se nahrávají beze změny."
+
+#: includes/class-assets.php:153
+msgid "Previous"
+msgstr "Předchozí"
+
+#: includes/class-assets.php:154
+msgid "Next"
+msgstr "Následující"
+
+#: includes/class-assets.php:157
+msgid "Preparing the image…"
+msgstr "Příprava obrázku…"
+
+#: includes/class-assets.php:158
+msgid "Uploading the image…"
+msgstr "Nahrávání obrázku…"
+
+#. translators: %s: number of images
+#: includes/class-assets.php:160
+#, php-format
+msgid "Uploading %s images…"
+msgstr "Nahrávání obrázků (%s)…"
+
+#: includes/class-assets.php:161
+msgid "Image inserted."
+msgstr "Obrázek byl vložen."
+
+#: includes/class-assets.php:162
+msgid "Image uploaded to the Media Library."
+msgstr "Obrázek byl nahrán do knihovny médií."
+
+#: includes/class-assets.php:163
+msgid "Featured image set."
+msgstr "Náhledový obrázek byl nastaven."
+
+#. translators: %s: reason given by the server
+#: includes/class-assets.php:165
+#, php-format
+msgid "Upload failed: %s"
+msgstr "Nahrání se nezdařilo: %s"
+
+#. translators: %s: largest file the server accepts, for example "8 MB"
+#: includes/class-assets.php:167
+#, php-format
+msgid "The image is larger than this server accepts (%s)."
+msgstr "Obrázek je větší, než tento server přijímá (%s)."
+
+#: includes/class-assets.php:168
+msgid "This type of image cannot be uploaded here."
+msgstr "Tento typ obrázku sem nelze nahrát."
+
+#: includes/class-assets.php:169
+msgid "The image in the clipboard could not be read."
+msgstr "Obrázek ve schránce se nepodařilo načíst."
+
+#: includes/class-assets.php:170
+msgid "Your session has expired. Reload the page and paste again."
+msgstr "Vaše přihlášení vypršelo. Obnovte stránku a vložte obrázek znovu."
+
+#: includes/class-assets.php:171
+msgid "You cannot upload files here."
+msgstr "Zde nemáte oprávnění nahrávat soubory."
+
+#: includes/class-assets.php:172
+msgid "The image is in the Media Library, but it cannot be inserted here."
+msgstr "Obrázek je v knihovně médií, ale sem ho vložit nelze."
+
+#: includes/class-assets.php:173
+msgid "Show the window next time"
+msgstr "Příště zobrazit okno"
+
+#: includes/class-assets.php:174
+msgid "View in the library"
+msgstr "Zobrazit v knihovně"
+
+#: includes/class-assets.php:175
+msgid "Close"
+msgstr "Zavřít"
+
+#. translators: %s: format, size in pixels and file size of the image in the clipboard
+#: includes/class-assets.php:179
+#, php-format
+msgid "In the clipboard: %s"
+msgstr "Ve schránce: %s"
+
+#. translators: %s: format, size in pixels and file size of the image that would be uploaded
+#: includes/class-assets.php:181
+#, php-format
+msgid "Would be uploaded: %s"
+msgstr "Nahrálo by se: %s"
+
+#: includes/class-assets.php:182
+msgid "There is no image in the clipboard."
+msgstr "Ve schránce není žádný obrázek."
